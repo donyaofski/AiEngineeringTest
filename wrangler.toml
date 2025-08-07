@@ -1,0 +1,7 @@
+name = "my-api-worker"
+type = "javascript"
+
+account_id = "08e57d096b093a816f8297f9aae77b96"
+workers_dev = true
+compatibility_date = "2025-08-07"
+main = "index.js"

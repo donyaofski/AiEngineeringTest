@@ -33,6 +33,8 @@ const THEIR_API_KEY = process.env.THEIR_API_KEY;
 
 // -- Endpoint: Generate Itinerary --
 app.post('/generate', async (context) => {
+  app.get('/', (context) => context.text('Hello from AI Itinerary Worker!'));
+
   const { destination, durationDays } = await context.req.json();
   const requestId = nanoid();
 
@@ -95,4 +97,4 @@ async function handleBackgroundItinerary(db, place, days, jobId) {
   }
 }
 
-export default app;
+export default app.fetch;
